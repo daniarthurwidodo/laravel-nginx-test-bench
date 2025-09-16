@@ -1,0 +1,8 @@
+#!/usr/bin/env php
+<?php
+
+// This is a minimal artisan file for our simple Laravel app
+// In a real Laravel app, this would be much more complex
+
+echo "Artisan is not fully implemented in this minimal setup.\n";
+echo "This is just a placeholder to prevent composer errors.\n";

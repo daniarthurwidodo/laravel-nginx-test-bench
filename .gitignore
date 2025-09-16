@@ -1,0 +1,62 @@
+# Environment variables
+.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Laravel specific
+/vendor/
+/node_modules/
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/*
+/bootstrap/cache/*.php
+Homestead.json
+Homestead.yaml
+.env.backup
+.phpunit.result.cache
+
+# Docker
+docker-compose.override.yml
+
+# Test files
+test_result.png
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Composer
+composer.phar
+composer.lock (unless it's a library)
+
+# Build artifacts
+*.zip
+*.tar.gz
+
+# PHPUnit
+.phpunit.cache/
+coverage/
+
+# Qwen session logs
+QWEN.md
